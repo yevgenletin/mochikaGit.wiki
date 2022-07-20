@@ -20,6 +20,17 @@ Cada _archivo_ puede estar en uno de los _tres estados:_
 
 <img width="514" alt="image" src="https://user-images.githubusercontent.com/10648800/180094386-669c5c9b-f0d1-41e2-a026-8dec6756856b.png">
 
+## Practica
+
+Creamos un archivo
+
+<img width="431" alt="image" src="https://user-images.githubusercontent.com/10648800/180096215-425bd221-c01b-4f24-8b10-ff405321d79c.png">
+
+`git status`
+
+`git add _nombreArchivo_`
+
+`git commit -m 'Nuestro mensaje'`
 
 
 
