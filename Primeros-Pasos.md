@@ -25,7 +25,21 @@ EL directorio git contiene todos los cambios de su historial y la rama actual co
 
 # Rastrear Archivos
 
-`git add _nombreArchivo_`
+`git add _nombreArchivo_` -> Añadir un archivo nuevo al Staging area
+
+> ### Staging area 
+> Un archivo mantenido por git que contiene toda la informacion sobre archivos y cambios estan hechos y van a ir para el siguiente commit.
+
+# Git status
+
+`git status`-> Obtener informacion sobre el arbol de trabajo actual y cambios pendientes
+
+<img width="511" alt="image" src="https://user-images.githubusercontent.com/10648800/180056285-16f49139-2b3e-428b-847b-127da73e9271.png">
+
+
+
+
+
 
 
 
