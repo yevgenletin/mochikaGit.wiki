@@ -13,6 +13,14 @@ Para todos los proyectos establecemos nuestro nombre y email
 
 `git clone` ->clonar un repositorio
 
+`ls -l .git/`
+
+para visualizar lo que contiene el directorio git
+
+<img width="437" alt="image" src="https://user-images.githubusercontent.com/10648800/180053149-040a0c29-36bb-4e72-b640-cee92e51d444.png">
+
+
+
 
 
 
