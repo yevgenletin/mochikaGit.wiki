@@ -18,6 +18,9 @@ Cada _archivo_ puede estar en uno de los _tres estados:_
 * Por etapas o Staged
 * Commited - Comprometido
 
+<img width="514" alt="image" src="https://user-images.githubusercontent.com/10648800/180094386-669c5c9b-f0d1-41e2-a026-8dec6756856b.png">
+
+
 
 
 
