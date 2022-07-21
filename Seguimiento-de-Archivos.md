@@ -40,6 +40,8 @@ El mensaje es muy importante para usted u otros desarrolladores que podrán leer
 
 `git log` -> Para ver los mensajes commit
 
+<img width="436" alt="image" src="https://user-images.githubusercontent.com/10648800/180189647-070d6875-280f-4561-865b-f73c8de8e48b.png">
+
 El mensaje consta de un mensaje corto no mas de 50 caracteres y abajo un mensaje largo mas detallado si es necesario. Debe ser lo mas descriptivo para que se entienda en un futuro.
 
 La inversión de tiempo ahora dará sus frutos en el futuro. 
