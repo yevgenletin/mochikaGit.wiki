@@ -32,8 +32,17 @@ Creamos un archivo
 
 `git commit -m 'Nuestro mensaje'`
 
+#Commit mensaje 
 
+El mensaje es muy importante para usted u otros desarrolladores que podrán leer el mensaje de confirmación mas tarde.
+¿Qué debe hacer un buen mensaje commit?
+* Debe ser claro y útil.
 
+`git log` -> Para ver los mensajes commit
+
+El mensaje consta de un mensaje corto no mas de 50 caracteres y abajo un mensaje largo mas detallado si es necesario. Debe ser lo mas descriptivo para que se entienda en un futuro.
+
+La inversión de tiempo ahora dará sus frutos en el futuro. 
 
 
  
