@@ -46,6 +46,12 @@ El mensaje consta de un mensaje corto no mas de 50 caracteres y abajo un mensaje
 
 La inversión de tiempo ahora dará sus frutos en el futuro. 
 
+# Salterse Staging Area 
+`git commit -a -m 'MENSAJE'`-> saltarse el Staging area y realizar directamente un commit.
 
- 
+Solo funciona para los archivos que ya estaban rastreados.
+
+
+
+
 
