@@ -26,11 +26,19 @@ Visualizamos con `git status`
 
 
 
-<img width="494" alt="image" src="https://user-images.githubusercontent.com/10648800/181309211-700ed385-0835-442a-a30e-88fe10aa2370.png">
+<img width="494" alt="image" src="https://user-images.githubusercontent.com/10648800/181309211-700ed385-0835-442a-a30e-88fe10aa2370.png"                 >                   
 
 
 `git add .gitignore`
 
 `git commit -m 'Add a git ignore file'`
 
-<img width="498" alt="image" src="https://user-images.githubusercontent.com/10648800/181308857-3565c548-209b-4a02-9d48-a1754a3afce9.png">
+Puede deshacer los cambios hasta la ultima instantanea de almacenamiento, antes de que se realicen las etapas.
+
+Cuando hemos añadido los cambios al Stage area utilizamos el comando 
+
+`git all_checks.py > output.txt`
+
+`git reset HEAD output.txt`
+
+ 
