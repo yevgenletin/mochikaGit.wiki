@@ -6,5 +6,7 @@
 Ejemplo:
 
 `git branch new-feature`
+
 `git branch`
+
 `git checkout -b new branch` -> crear una nueva rama y cambiarse a ella.
