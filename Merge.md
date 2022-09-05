@@ -24,4 +24,16 @@ Estando en la rama experimental lanzamos el siguiente comando
 
 `git merge master -m "Un mensaje del merge master en el branch experimental"`
 
+YA tenemos la rama experimental actualizada con todos los cambios de master.
+
+## Subir una rama al repositorio remoto (Github o similar)
+
+Por mucho que creamos ramas en nuestro ordenador, las rams no se publican en el ordenador:
+
+`git push -u origin experimental`
+
+Estamos haciendo un push hacia origin, nombre que se suele dar al repositorio en remoto
+
+
+
 
