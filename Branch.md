@@ -5,8 +5,18 @@
 
 Ejemplo:
 
+## crear nueva rama.
+
 `git branch new-feature`
+
+##  visualizar las ramas que tenemos
 
 `git branch`
 
-`git checkout -b new branch` -> crear una nueva rama y cambiarse a ella.
+## crear una nueva rama y cambiarse a ella.
+
+`git checkout -b new branch` 
+
+## seleccionar una rama ya existente.
+
+`git checkout branch`
