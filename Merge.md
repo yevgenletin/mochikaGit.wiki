@@ -34,6 +34,26 @@ Por mucho que creamos ramas en nuestro ordenador, las rams no se publican en el 
 
 Estamos haciendo un push hacia origin, nombre que se suele dar al repositorio en remoto
 
+## Conflictos con merge
+
+Git nos hace la fusion automaticamente pero algunas veces tenemmos conflictos y le tenemmos que decir git como resolverlos.
+
+1. Desde la rama master ejecutamos: 
+`git merge nueva-rama .m "merge nueva-rama con master"`
+
+2. No permite hacer merge y nos dice que resolvamos el conflicto
+
+3. resolvemos el conflicto
+
+4. git add archivo
+
+5. git commit -m "mensaje"
+
+6. git merge nueva-rama -m "conflicto solucionado"
+
+
+
+
 
 
 
